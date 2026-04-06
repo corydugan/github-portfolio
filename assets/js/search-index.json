@@ -1,0 +1,116 @@
+[
+  {
+    "title": "Home",
+    "url": "/",
+    "content": "Peer-reviewed research, real-world health impact. Postdoctoral Research Fellow at Pennington Biomedical and consultant at HolisticHer, delivering evidence-based health solutions for individuals and organisations.",
+    "tags": ["home"]
+  },
+  {
+    "title": "Projects & Research",
+    "url": "/projects/",
+    "content": "Clinical trials, systematic reviews, community health screening across iron metabolism, women's health, nutrition, and exercise physiology.",
+    "tags": ["projects", "research"]
+  },
+  {
+    "title": "IRONWOMAN Trial",
+    "url": "/projects/",
+    "content": "Double-blind RCT examining the effect of intravenous iron therapy on exercise performance, fatigue, and mood in iron-deficient recreationally active females. Published in BJSM.",
+    "tags": ["clinical trial", "iron deficiency", "women's health", "BJSM"]
+  },
+  {
+    "title": "IV Iron for Non-Anaemic Iron Deficiency",
+    "url": "/projects/",
+    "content": "Abridged Cochrane systematic review and meta-analysis of intravenous iron therapy for adults with non-anaemic iron deficiency. Cited by WHO Patient Blood Management guidelines.",
+    "tags": ["systematic review", "meta-analysis", "WHO", "Cochrane"]
+  },
+  {
+    "title": "Caloric Restriction & Iron Status",
+    "url": "/projects/",
+    "content": "Analysed 2-year caloric restriction effects on indicators of anaemia, iron status, and hepcidin in healthy adults from the CALERIE trial. Published in The Journal of Nutrition.",
+    "tags": ["nutrition", "biomarkers", "CALERIE"]
+  },
+  {
+    "title": "Community Iron Deficiency Screening",
+    "url": "/projects/",
+    "content": "Designed and implemented large-scale community screening projects reaching 3,000+ women for iron deficiency and anaemia.",
+    "tags": ["screening", "women's health", "public health", "community"]
+  },
+  {
+    "title": "Iron & Women's Health (PhD)",
+    "url": "/projects/",
+    "content": "Doctoral research exploring iron deficiency, management, and treatment in active women. 14 peer-reviewed publications during candidature. BJSM PhD Academy Award.",
+    "tags": ["PhD", "iron deficiency", "award"]
+  },
+  {
+    "title": "High Altitude, Exercise & Type 1 Diabetes",
+    "url": "/projects/",
+    "content": "Effects of simulated high altitude on blood glucose levels during exercise in individuals with type 1 diabetes. Published in JCEM. Covered by 40+ media outlets.",
+    "tags": ["type 1 diabetes", "exercise", "JCEM", "media"]
+  },
+  {
+    "title": "The Misogyny of Iron Deficiency",
+    "url": "/projects/",
+    "content": "Landmark commentary on gender disparities in iron deficiency diagnosis and treatment. Wiley Top Downloaded Article 2021. Altmetric score: 158.",
+    "tags": ["commentary", "women's health", "iron deficiency"]
+  },
+  {
+    "title": "Iron Supplementation & Physical Capacity (IPD Meta-Analysis)",
+    "url": "/projects/",
+    "content": "Individual patient data meta-analysis examining the efficacy of iron supplementation on physical capacity in non-anaemic iron deficient individuals.",
+    "tags": ["IPD meta-analysis", "iron", "protocol"]
+  },
+  {
+    "title": "Rest Breaks & Mining Performance",
+    "url": "/projects/",
+    "content": "Influence of rest break frequency and duration on physical performance and psychophysiological responses in mining simulation. Cited by OSHA and Public Health Ontario.",
+    "tags": ["occupational health", "OSHA", "exercise"]
+  },
+  {
+    "title": "DARP Trial",
+    "url": "/projects/",
+    "content": "RCT investigating whether drinking water before and during exercise in the heat increases the rate of fall in blood glucose in people with type 1 diabetes. NHMRC funded.",
+    "tags": ["clinical trial", "type 1 diabetes", "NHMRC"]
+  },
+  {
+    "title": "Iron Optimisation in Pregnancy",
+    "url": "/projects/",
+    "content": "Contributing author to haematology in obstetric and women's health collaborative consensus statement on iron management in pregnancy.",
+    "tags": ["consensus", "pregnancy", "guidelines"]
+  },
+  {
+    "title": "Carbon Monoxide & Haemoglobin Mass",
+    "url": "/projects/",
+    "content": "Critical commentary on the use of carbon monoxide inhalation to increase haemoglobin mass in sport. Published in BJSM.",
+    "tags": ["sports science", "commentary", "BJSM"]
+  },
+  {
+    "title": "Publications & Curriculum Vitae",
+    "url": "/publications/",
+    "content": "26 peer-reviewed publications, $850K+ in research funding, policy citations by WHO and OSHA, editorial roles at PLOS One and Women's Health. BJSM PhD Academy Award.",
+    "tags": ["publications", "CV", "awards"]
+  },
+  {
+    "title": "HolisticHer Consulting",
+    "url": "https://drcorydugan.com/",
+    "content": "Evidence-based women's health consulting for individuals and corporate organisations. Personalised coaching programs for iron deficiency, menstrual health, and nutrition. Corporate workplace wellness screening.",
+    "tags": ["consulting", "HolisticHer", "women's health", "corporate"]
+  },
+  {
+    "title": "Contact",
+    "url": "/contact/",
+    "content": "Get in touch for research collaboration, consulting engagement, media inquiry, or workplace health program. Email, LinkedIn, ORCID, ResearchGate, GitHub.",
+    "tags": ["contact", "email"]
+  },
+  {
+    "title": "Blog",
+    "url": "/blog/",
+    "content": "Articles on reproducible research workflows, health data analysis, and translating evidence into practice.",
+    "tags": ["blog", "articles"]
+  },
+  {
+    "title": "Demos",
+    "url": "/demos/",
+    "content": "Interactive data visualisations and tools exploring health and nutrition datasets.",
+    "tags": ["demos", "visualisation", "interactive"]
+  }
+]

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Cory Dugan</title>
+  <meta name="description" content="Research projects spanning clinical trials, systematic reviews, community screening, and statistical modelling.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/github-portfolio/assets/css/variables.css">
+  <link rel="stylesheet" href="/github-portfolio/assets/css/base.css">
+  <link rel="stylesheet" href="/github-portfolio/assets/css/layout.css">
+  <link rel="stylesheet" href="/github-portfolio/assets/css/components.css">
+  <link rel="stylesheet" href="/github-portfolio/assets/css/pages.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div id="site-nav"></div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Projects</span>
+          <h1 class="section__title">Research &amp; Data Science Projects</h1>
+          <p class="section__desc">
+            From clinical trials to systematic reviews and community health screening
+            — selected work from my research career.
+          </p>
+        </div>
+
+        <!-- Filter pills -->
+        <div class="filters">
+          <button class="filter-pill filter-pill--active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="clinical-trial">Clinical Trials</button>
+          <button class="filter-pill" data-filter="systematic-review">Systematic Reviews</button>
+          <button class="filter-pill" data-filter="iron-deficiency">Iron Deficiency</button>
+          <button class="filter-pill" data-filter="womens-health">Women's Health</button>
+          <button class="filter-pill" data-filter="nutrition">Nutrition</button>
+          <button class="filter-pill" data-filter="exercise">Exercise Physiology</button>
+          <button class="filter-pill" data-filter="diabetes">Type 1 Diabetes</button>
+        </div>
+
+        <!-- Project cards -->
+        <div class="grid grid--3">
+
+          <div class="card project-card" data-tags="clinical-trial, iron-deficiency, womens-health">
+            <span class="card__eyebrow">Randomised Control Trial &middot; BJSM 2025</span>
+            <h3 class="card__title">IRONWOMAN Trial</h3>
+            <p class="card__desc">
+              Double-blind RCT examining the effect of intravenous iron therapy on exercise performance,
+              fatigue scores, and mood states in iron-deficient recreationally active females of reproductive age.
+              Published in the British Journal of Sports Medicine.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Clinical Trial</span>
+              <span class="tag">Iron Deficiency</span>
+              <span class="tag">Women's Health</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="systematic-review, iron-deficiency">
+            <span class="card__eyebrow">Systematic Review &middot; JCSM 2022</span>
+            <h3 class="card__title">IV Iron for Non-Anaemic Iron Deficiency</h3>
+            <p class="card__desc">
+              Abridged Cochrane systematic review and meta-analysis of intravenous iron therapy
+              for adults with non-anaemic iron deficiency. Cited by WHO Patient Blood Management guidelines (2025).
+            </p>
+            <div class="card__tags">
+              <span class="tag">Meta-Analysis</span>
+              <span class="tag">WHO Cited</span>
+              <span class="tag">Cochrane</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="nutrition, iron-deficiency">
+            <span class="card__eyebrow">Randomised Clinical Trial &middot; J Nutrition 2026</span>
+            <h3 class="card__title">Caloric Restriction &amp; Iron Status</h3>
+            <p class="card__desc">
+              Analysed 2-year caloric restriction effects on indicators of anaemia, iron status,
+              and hepcidin in healthy adults from the CALERIE trial. Published in The Journal of Nutrition.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Nutrition</span>
+              <span class="tag">Biomarkers</span>
+              <span class="tag">R</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="womens-health, iron-deficiency">
+            <span class="card__eyebrow">Community Health &middot; 2021&ndash;2023</span>
+            <h3 class="card__title">Community Iron Deficiency Screening</h3>
+            <p class="card__desc">
+              Designed and implemented large-scale community screening projects reaching 3,000+ women
+              for iron deficiency and anaemia, linking community-based diagnostics with health system decision-making.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Screening</span>
+              <span class="tag">Women's Health</span>
+              <span class="tag">Public Health</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="womens-health, iron-deficiency">
+            <span class="card__eyebrow">PhD Thesis &middot; BJSM Academy Award 2024</span>
+            <h3 class="card__title">Iron &amp; Women's Health</h3>
+            <p class="card__desc">
+              Doctoral research exploring iron deficiency, management, and treatment in active women.
+              A multidimensional investigation spanning 14 peer-reviewed publications during candidature.
+              Awarded BJSM PhD Academy Award.
+            </p>
+            <div class="card__tags">
+              <span class="tag">PhD</span>
+              <span class="tag">14 Publications</span>
+              <span class="tag">Award</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="diabetes, exercise">
+            <span class="card__eyebrow">Clinical Research &middot; JCEM 2021</span>
+            <h3 class="card__title">High Altitude, Exercise &amp; Type 1 Diabetes</h3>
+            <p class="card__desc">
+              Investigated the effects of simulated high altitude on blood glucose levels during exercise
+              in individuals with type 1 diabetes. Published in The Journal of Clinical Endocrinology &amp; Metabolism.
+              Covered by 40+ media outlets.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Type 1 Diabetes</span>
+              <span class="tag">Exercise</span>
+              <span class="tag">40+ Media</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="iron-deficiency, womens-health">
+            <span class="card__eyebrow">Commentary &middot; Anaesthesia 2021</span>
+            <h3 class="card__title">The Misogyny of Iron Deficiency</h3>
+            <p class="card__desc">
+              Landmark commentary on gender disparities in iron deficiency diagnosis and treatment.
+              Wiley Top Downloaded Article 2021. Altmetric score: 158 (top 5% of all research output).
+            </p>
+            <div class="card__tags">
+              <span class="tag">Altmetric: 158</span>
+              <span class="tag">Top Downloaded</span>
+              <span class="tag">Women's Health</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="systematic-review, iron-deficiency">
+            <span class="card__eyebrow">IPD Meta-Analysis &middot; In Progress</span>
+            <h3 class="card__title">Iron Supplementation &amp; Physical Capacity</h3>
+            <p class="card__desc">
+              Individual patient data meta-analysis examining the efficacy of iron supplementation
+              on physical capacity in non-anaemic iron deficient individuals. Protocol published in
+              Journal of Systematic Reviews and SquareOne.
+            </p>
+            <div class="card__tags">
+              <span class="tag">IPD Meta-Analysis</span>
+              <span class="tag">Iron</span>
+              <span class="tag">Protocol</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="exercise">
+            <span class="card__eyebrow">Occupational Health &middot; EJAP 2022</span>
+            <h3 class="card__title">Rest Breaks &amp; Mining Performance</h3>
+            <p class="card__desc">
+              Investigated the influence of rest break frequency and duration on physical performance
+              and psychophysiological responses in mining simulation. Cited by OSHA and Public Health Ontario.
+            </p>
+            <div class="card__tags">
+              <span class="tag">OSHA Cited</span>
+              <span class="tag">Occupational Health</span>
+              <span class="tag">Exercise</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="clinical-trial, diabetes, exercise">
+            <span class="card__eyebrow">Clinical Trial &middot; NHMRC Funded</span>
+            <h3 class="card__title">DARP Trial</h3>
+            <p class="card__desc">
+              Randomised control trial investigating whether drinking water before and during exercise
+              in the heat increases the rate of fall in blood glucose in people with type 1 diabetes.
+              Funded by NHMRC ($60,000).
+            </p>
+            <div class="card__tags">
+              <span class="tag">Clinical Trial</span>
+              <span class="tag">Type 1 Diabetes</span>
+              <span class="tag">NHMRC</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="womens-health, iron-deficiency">
+            <span class="card__eyebrow">Consensus Statement &middot; 2025</span>
+            <h3 class="card__title">Iron Optimisation in Pregnancy</h3>
+            <p class="card__desc">
+              Contributing author to a haematology in obstetric and women's health collaborative
+              consensus statement on iron management in pregnancy. Published in Internal Medicine Journal.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Consensus</span>
+              <span class="tag">Pregnancy</span>
+              <span class="tag">Guidelines</span>
+            </div>
+          </div>
+
+          <div class="card project-card" data-tags="iron-deficiency">
+            <span class="card__eyebrow">Commentary &middot; BJSM 2025</span>
+            <h3 class="card__title">Carbon Monoxide &amp; Haemoglobin Mass</h3>
+            <p class="card__desc">
+              Critical commentary on the use of carbon monoxide inhalation to increase haemoglobin mass
+              in sport — examining the evidence and safety implications. Published in BJSM.
+            </p>
+            <div class="card__tags">
+              <span class="tag">Sports Science</span>
+              <span class="tag">Commentary</span>
+              <span class="tag">BJSM</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="search-modal"></div>
+
+  <script src="/github-portfolio/assets/js/theme.js"></script>
+  <script src="/github-portfolio/assets/js/components.js"></script>
+  <script src="/github-portfolio/assets/js/search.js"></script>
+  <script src="/github-portfolio/assets/js/filters.js"></script>
+</body>
+</html>
