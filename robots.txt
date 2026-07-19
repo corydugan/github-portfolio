@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://corydugan.github.io/sitemap.xml
+Sitemap: https://corydugan.github.io/github-portfolio/sitemap.xml

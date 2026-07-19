@@ -161,7 +161,7 @@ main {
 .pub-item__year {
   font-family: var(--font-code);
   font-size: var(--text-xs);
-  color: var(--color-accent);
+  color: var(--color-accent-text);
 }
 
 /* ============================================

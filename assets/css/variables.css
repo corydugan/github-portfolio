@@ -14,6 +14,10 @@
   --color-heading: #FFFFFF;
   --color-accent: #3A6B94;
   --color-accent-hover: #4a7fad;
+  /* Legible accent for TEXT on dark surfaces (>=4.5:1 on bg and surface). Use for
+     eyebrows, section labels, outline-button text, and body links. Do NOT reuse
+     --color-accent for small text: it fails WCAG AA on the dark theme. */
+  --color-accent-text: #8FB8DC;
   --color-accent-light: rgba(58, 107, 148, 0.15);
   --color-border: rgba(255, 255, 255, 0.08);
   --color-border-strong: rgba(255, 255, 255, 0.15);
@@ -76,6 +80,7 @@
   --color-heading: #0D1B2A;
   --color-accent: #3A6B94;
   --color-accent-hover: #2d5a80;
+  --color-accent-text: #2d5a80;
   --color-accent-light: rgba(58, 107, 148, 0.1);
   --color-border: rgba(13, 27, 42, 0.08);
   --color-border-strong: rgba(13, 27, 42, 0.15);

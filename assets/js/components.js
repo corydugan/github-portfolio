@@ -55,10 +55,16 @@
     });
   }
 
+  function setFooterYear() {
+    const el = document.getElementById('footer-year');
+    if (el) el.textContent = new Date().getFullYear();
+  }
+
   // Load all components, then run post-load setup
   Promise.all(components.map(loadComponent)).then(() => {
     setActiveNav();
     setupMobileMenu();
+    setFooterYear();
 
     // Dispatch event so other scripts (theme.js, search.js) can hook in
     document.dispatchEvent(new CustomEvent('components:loaded'));
